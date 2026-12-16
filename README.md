@@ -1,4 +1,4 @@
-# Nominal image fidelity and process variation in inverse lithography
+# Lithographic Pattern Fidelity
 
 [Research note and four comparison plates](OpenILT-study.pdf) · [Per-clip results](results/per-clip.csv) · [All 72 condition records](results/conditions.csv) · [Experiment](study.py)
 
