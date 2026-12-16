@@ -1,0 +1,7 @@
+mask,condition,connectivity,n_rows,first,last
+target,F100,feature absent,0,,
+target,D102,feature absent,0,,
+nominal,F100,separate,0,,
+nominal,D102,separate,0,,
+variation,F100,separate,0,,
+variation,D102,merged,6,902,907

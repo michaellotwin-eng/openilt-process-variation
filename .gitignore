@@ -1,0 +1,7 @@
+# Local checkout of the pinned upstream simulator
+/OpenILT/
+
+# Python runtime
+.venv/
+__pycache__/
+*.py[cod]

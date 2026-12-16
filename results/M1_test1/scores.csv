@@ -1,0 +1,4 @@
+clip,mask,selected_step,nominal_epe,nominal_error_px,pv_band_px,held_epe_sum,held_epe_max,held_mean_error_px,perimeter_px,islands,tiny_lt400,tiny_lt100,tiny_lt900
+M1_test1,target,0,86,116184,45874,264,91,119476.33,7136,10,0,0,0
+M1_test1,nominal,36,5,43537,57893,25,11,49732.33,9216,10,0,0,0
+M1_test1,variation,36,5,46518,54578,28,12,49912.33,9136,10,0,0,0

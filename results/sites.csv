@@ -1,0 +1,5 @@
+clip,condition,x,y,nominal_violation,variation_violation
+M1_test1,D100,1184,1322,0,1
+M1_test2,D102,1224,1196,0,1
+M1_test3,D102,800,1224,0,1
+M1_test4,D100,1198,1089,1,0

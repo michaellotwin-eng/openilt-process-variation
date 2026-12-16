@@ -1,0 +1,35 @@
+{
+  "revision": "dabb97c6ca3dfd159362e48273c436444c77353b",
+  "clip": "M1_test1",
+  "input_sha256": "398554df58c5bde23c9e638d5293d05a4ff13fadb67657d63e85dd7f25a97e2f",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.2.6",
+  "opencv": "4.11.0",
+  "parity_512": {
+    "F100": {
+      "max_abs_error": 7.748603820800781e-07,
+      "binary_disagreements": 0
+    },
+    "F102": {
+      "max_abs_error": 8.940696716308594e-07,
+      "binary_disagreements": 0
+    },
+    "D098": {
+      "max_abs_error": 8.344650268554688e-07,
+      "binary_disagreements": 0
+    },
+    "F098": {
+      "max_abs_error": 8.940696716308594e-07,
+      "binary_disagreements": 0
+    },
+    "D100": {
+      "max_abs_error": 7.748603820800781e-07,
+      "binary_disagreements": 0
+    },
+    "D102": {
+      "max_abs_error": 9.5367431640625e-07,
+      "binary_disagreements": 0
+    }
+  }
+}
