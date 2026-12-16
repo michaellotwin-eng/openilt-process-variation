@@ -99,3 +99,5 @@ The verification program recalculates metrics from saved binary images. With the
 
 1. S. Banerjee, Z. Li and S. R. Nassif. [ICCAD-2013 CAD contest in mask optimization and benchmark suite](https://doi.org/10.1109/ICCAD.2013.6691131). IEEE/ACM International Conference on Computer-Aided Design, 2013.
 2. OpenOPC. [OpenILT](https://github.com/OpenOPC/OpenILT/tree/dabb97c6ca3dfd159362e48273c436444c77353b). The simulation source, metric implementation and configuration are linked in the methods. The archive contains original analysis code and derived results. The upstream repository retains its own license.
+
+<!-- Summary of pattern fidelity and process variation in OpenILT. -->
